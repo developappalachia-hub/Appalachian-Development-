@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appalachian Development | Proctorville, OH</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <div class="container">
+            <h1>Appalachian Development</h1>
+            <nav>
+                <ul>
+                    <li><a href="#about">Our Mission</a></li>
+                    <li><a href="#housing">Housing Rehab</a></li>
+                    <li><a href="#tool-library">Tool Library</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Building Community. Restoring Opportunity.</h2>
+            <p>Empowering Proctorville and the greater Tri-State area through regional revitalization, localized resource sharing, and housing rehabilitation.</p>
+        </div>
+    </section>
+
+    <!-- Main Content Sections -->
+    <main class="container">
+        
+        <section id="about" class="card">
+            <h2>Our Mission</h2>
+            <p>Appalachian Development is a 501(c)(3) non-profit organization dedicated to economic transition, community development, and building local stability across Lawrence County and the surrounding regions.</p>
+        </section>
+
+        <section id="housing" class="card">
+            <h2>Housing Rehabilitation & Stabilizing Communities</h2>
+            <p>Through strategic initiatives like the <em>Welcome Home Ohio (WHO) Grant Program</em>, we focus on property development and restoring residential spaces to provide secure, local housing stock.</p>
+        </section>
+
+        <section id="tool-library" class="card">
+            <h2>Community Tool & Appliance Library</h2>
+            <p>We are actively working on site acquisition in Proctorville to launch a centralized lending library. This facility will manage tool and appliance donations, lowering the barrier to entry for home repairs and DIY maintenance.</p>
+        </section>
+
+        <section id="contact" class="card">
+            <h2>Contact Us</h2>
+            <form name="contact" method="POST" netlify>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Appalachian Development. All Rights Reserved.</p>
+            <p>Based in Proctorville, Ohio</p>
+            <p><a href="mailto:appalachiandevelopment@gmail.com">appalachiandevelopment@gmail.com</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
